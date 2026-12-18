@@ -1,0 +1,203 @@
+{
+  "individual": {
+    "by_subject": {
+      "7": {
+        "correct": 3,
+        "n": 4,
+        "auc": {
+          "value": 1.0,
+          "wins": 4.0,
+          "comparisons": 4
+        }
+      },
+      "8": {
+        "correct": 4,
+        "n": 4,
+        "auc": {
+          "value": 1.0,
+          "wins": 4.0,
+          "comparisons": 4
+        }
+      },
+      "9": {
+        "correct": 4,
+        "n": 4,
+        "auc": {
+          "value": 1.0,
+          "wins": 4.0,
+          "comparisons": 4
+        }
+      },
+      "10": {
+        "correct": 4,
+        "n": 4,
+        "auc": {
+          "value": 1.0,
+          "wins": 4.0,
+          "comparisons": 4
+        }
+      }
+    },
+    "by_target": {
+      "cereal": {
+        "n": 8,
+        "correct": 7
+      },
+      "milk": {
+        "n": 8,
+        "correct": 8
+      }
+    },
+    "by_session": {
+      "4": {
+        "n": 18,
+        "correct": 13
+      },
+      "4/cereal": {
+        "n": 10,
+        "correct": 6
+      },
+      "4/milk": {
+        "n": 8,
+        "correct": 7
+      },
+      "3": {
+        "n": 14,
+        "correct": 12
+      },
+      "3/cereal": {
+        "n": 6,
+        "correct": 5
+      },
+      "3/milk": {
+        "n": 8,
+        "correct": 7
+      }
+    },
+    "two_read_correct": 15,
+    "pooled_auc": {
+      "value": 1.0,
+      "wins": 64.0,
+      "comparisons": 64
+    },
+    "within_subject_auc": {
+      "value": 1.0,
+      "wins": 16.0,
+      "comparisons": 16
+    },
+    "subjects_above_half": 4,
+    "gates": {
+      "both_class": true,
+      "subjects": true,
+      "paired_auc": true
+    },
+    "pass_gate": true
+  },
+  "cross_subject": {
+    "by_subject": {
+      "7": {
+        "correct": 2,
+        "n": 4,
+        "auc": {
+          "value": 1.0,
+          "wins": 4.0,
+          "comparisons": 4
+        }
+      },
+      "8": {
+        "correct": 1,
+        "n": 4,
+        "auc": {
+          "value": 0.25,
+          "wins": 1.0,
+          "comparisons": 4
+        }
+      },
+      "9": {
+        "correct": 2,
+        "n": 4,
+        "auc": {
+          "value": 0.5,
+          "wins": 2.0,
+          "comparisons": 4
+        }
+      },
+      "10": {
+        "correct": 3,
+        "n": 4,
+        "auc": {
+          "value": 0.75,
+          "wins": 3.0,
+          "comparisons": 4
+        }
+      }
+    },
+    "by_target": {
+      "cereal": {
+        "n": 8,
+        "correct": 3
+      },
+      "milk": {
+        "n": 8,
+        "correct": 5
+      }
+    },
+    "by_session": {
+      "4": {
+        "n": 18,
+        "correct": 9
+      },
+      "4/cereal": {
+        "n": 10,
+        "correct": 5
+      },
+      "4/milk": {
+        "n": 8,
+        "correct": 4
+      },
+      "3": {
+        "n": 14,
+        "correct": 9
+      },
+      "3/cereal": {
+        "n": 6,
+        "correct": 3
+      },
+      "3/milk": {
+        "n": 8,
+        "correct": 6
+      }
+    },
+    "two_read_correct": 8,
+    "pooled_auc": {
+      "value": 0.59375,
+      "wins": 38.0,
+      "comparisons": 64
+    },
+    "within_subject_auc": {
+      "value": 0.625,
+      "wins": 10.0,
+      "comparisons": 16
+    },
+    "subjects_above_half": 1,
+    "gates": {
+      "both_class": false,
+      "subjects": false,
+      "paired_auc": true
+    },
+    "pass_gate": false
+  },
+  "paired_outcomes": {
+    "gain": 7,
+    "loss": 0,
+    "both_correct": 8,
+    "both_wrong": 1
+  },
+  "donor_session_matches": {
+    "7": 14,
+    "8": 12,
+    "9": 12,
+    "10": 16
+  },
+  "margins_sha256": "409bf01177584322c86b37d69c613a530f888308cc0fb7d7169ee4a294cf8f51"
+}

@@ -1,0 +1,904 @@
+{
+  "pairs": {
+    "p1062_lemon_lime_calibration": {
+      "panels": {
+        "n_cases": 6,
+        "arms": {
+          "balanced": {
+            "early": {
+              "accuracy": 0.5185185185185185,
+              "target0": 0.6898148148148149,
+              "target1": 0.34722222222222215,
+              "auc": 0.6087962962962963,
+              "second_rate": 0.3287037037037037,
+              "absolute_bias": 0.22685185185185186
+            },
+            "late": {
+              "accuracy": 0.33564814814814814,
+              "target0": 0.523148148148148,
+              "target1": 0.14814814814814814,
+              "auc": 0.32175925925925924,
+              "second_rate": 0.3125,
+              "absolute_bias": 0.24305555555555555
+            },
+            "accuracy_cross_minus_same": 0.21990740740740736,
+            "mean_absolute_bias": 0.23495370370370372
+          },
+          "natural": {
+            "early": {
+              "accuracy": 0.5347222222222222,
+              "target0": 0.7592592592592592,
+              "target1": 0.3101851851851852,
+              "auc": 0.6504629629629629,
+              "second_rate": 0.27546296296296297,
+              "absolute_bias": 0.2800925925925926
+            },
+            "late": {
+              "accuracy": 0.40509259259259256,
+              "target0": 0.46296296296296297,
+              "target1": 0.34722222222222227,
+              "auc": 0.40740740740740744,
+              "second_rate": 0.4421296296296296,
+              "absolute_bias": 0.21064814814814814
+            },
+            "accuracy_cross_minus_same": 0.24537037037037038,
+            "mean_absolute_bias": 0.24537037037037038
+          }
+        },
+        "effect": {
+          "accuracy_cross_minus_same": {
+            "mean": -0.025462962962962982,
+            "lower": 3,
+            "higher": 3,
+            "equal": 0
+          },
+          "mean_absolute_bias": {
+            "mean": -0.010416666666666676,
+            "lower": 3,
+            "higher": 2,
+            "equal": 1
+          }
+        }
+      },
+      "weighted": {
+        "n_cases": 0
+      },
+      "cases": [
+        {
+          "subject": 7,
+          "fit_phase": "early",
+          "session_counts": [
+            3,
+            1,
+            1,
+            3
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "natural_quota": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 9,
+              "early": {
+                "accuracy": 0.3611111111111111,
+                "target0": 0.5555555555555556,
+                "target1": 0.16666666666666666,
+                "auc": 0.2777777777777778,
+                "second_rate": 0.3055555555555556,
+                "absolute_bias": 0.3611111111111111
+              },
+              "late": {
+                "accuracy": 0.3888888888888889,
+                "target0": 0.7222222222222222,
+                "target1": 0.05555555555555555,
+                "auc": 0.3888888888888889,
+                "second_rate": 0.16666666666666666,
+                "absolute_bias": 0.3333333333333333
+              },
+              "accuracy_cross_minus_same": 0.02777777777777779,
+              "mean_absolute_bias": 0.3472222222222222
+            },
+            "natural": {
+              "n_subsets": 9,
+              "early": {
+                "accuracy": 0.5833333333333334,
+                "target0": 0.5555555555555556,
+                "target1": 0.6111111111111112,
+                "auc": 0.5277777777777778,
+                "second_rate": 0.5277777777777778,
+                "absolute_bias": 0.3055555555555556
+              },
+              "late": {
+                "accuracy": 0.8055555555555556,
+                "target0": 0.7777777777777778,
+                "target1": 0.8333333333333334,
+                "auc": 0.9444444444444444,
+                "second_rate": 0.5277777777777778,
+                "absolute_bias": 0.1388888888888889
+              },
+              "accuracy_cross_minus_same": 0.2222222222222222,
+              "mean_absolute_bias": 0.22222222222222224
+            }
+          },
+          "weighted": {},
+          "fit_trials": 8
+        },
+        {
+          "subject": 7,
+          "fit_phase": "late",
+          "session_counts": [
+            2,
+            0,
+            2,
+            4
+          ],
+          "balanced_quota": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "natural_quota": null,
+          "status": "absent_class_in_session",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 8,
+          "fit_phase": "early",
+          "session_counts": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "natural_quota": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.4166666666666667,
+                "target0": 0.6666666666666666,
+                "target1": 0.16666666666666666,
+                "auc": 0.5416666666666666,
+                "second_rate": 0.25,
+                "absolute_bias": 0.25
+              },
+              "late": {
+                "accuracy": 0.5,
+                "target0": 0.6666666666666666,
+                "target1": 0.3333333333333333,
+                "auc": 0.4583333333333333,
+                "second_rate": 0.3333333333333333,
+                "absolute_bias": 0.25
+              },
+              "accuracy_cross_minus_same": 0.08333333333333331,
+              "mean_absolute_bias": 0.25
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.25,
+                "target0": 0.5,
+                "target1": 0.0,
+                "auc": 0.375,
+                "second_rate": 0.25,
+                "absolute_bias": 0.25
+              },
+              "late": {
+                "accuracy": 0.625,
+                "target0": 1.0,
+                "target1": 0.25,
+                "auc": 1.0,
+                "second_rate": 0.125,
+                "absolute_bias": 0.375
+              },
+              "accuracy_cross_minus_same": 0.375,
+              "mean_absolute_bias": 0.3125
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 8,
+          "fit_phase": "late",
+          "session_counts": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "natural_quota": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.6666666666666666,
+                "target0": 0.75,
+                "target1": 0.5833333333333334,
+                "auc": 0.8333333333333334,
+                "second_rate": 0.4166666666666667,
+                "absolute_bias": 0.08333333333333333
+              },
+              "late": {
+                "accuracy": 0.5833333333333334,
+                "target0": 0.9166666666666666,
+                "target1": 0.25,
+                "auc": 0.75,
+                "second_rate": 0.16666666666666666,
+                "absolute_bias": 0.3333333333333333
+              },
+              "accuracy_cross_minus_same": 0.08333333333333326,
+              "mean_absolute_bias": 0.20833333333333331
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.875,
+                "target0": 1.0,
+                "target1": 0.75,
+                "auc": 0.875,
+                "second_rate": 0.375,
+                "absolute_bias": 0.125
+              },
+              "late": {
+                "accuracy": 0.375,
+                "target0": 0.5,
+                "target1": 0.25,
+                "auc": 0.5,
+                "second_rate": 0.375,
+                "absolute_bias": 0.125
+              },
+              "accuracy_cross_minus_same": 0.5,
+              "mean_absolute_bias": 0.125
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 9,
+          "fit_phase": "early",
+          "session_counts": [
+            4,
+            1,
+            0,
+            3
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "natural_quota": null,
+          "status": "absent_class_in_session",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 9,
+          "fit_phase": "late",
+          "session_counts": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "balanced_quota": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "natural_quota": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.625,
+                "target0": 0.6666666666666666,
+                "target1": 0.5833333333333334,
+                "auc": 0.7083333333333334,
+                "second_rate": 0.4583333333333333,
+                "absolute_bias": 0.125
+              },
+              "late": {
+                "accuracy": 0.08333333333333333,
+                "target0": 0.16666666666666666,
+                "target1": 0.0,
+                "auc": 0.0,
+                "second_rate": 0.4166666666666667,
+                "absolute_bias": 0.08333333333333333
+              },
+              "accuracy_cross_minus_same": 0.5416666666666666,
+              "mean_absolute_bias": 0.10416666666666666
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.375,
+                "target0": 0.75,
+                "target1": 0.0,
+                "auc": 0.5,
+                "second_rate": 0.125,
+                "absolute_bias": 0.375
+              },
+              "late": {
+                "accuracy": 0.0,
+                "target0": 0.0,
+                "target1": 0.0,
+                "auc": 0.0,
+                "second_rate": 0.5,
+                "absolute_bias": 0.0
+              },
+              "accuracy_cross_minus_same": 0.375,
+              "mean_absolute_bias": 0.1875
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 10,
+          "fit_phase": "early",
+          "session_counts": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "natural_quota": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.4166666666666667,
+                "target0": 0.75,
+                "target1": 0.08333333333333333,
+                "auc": 0.5416666666666666,
+                "second_rate": 0.16666666666666666,
+                "absolute_bias": 0.3333333333333333
+              },
+              "late": {
+                "accuracy": 0.4166666666666667,
+                "target0": 0.6666666666666666,
+                "target1": 0.16666666666666666,
+                "auc": 0.3333333333333333,
+                "second_rate": 0.25,
+                "absolute_bias": 0.4166666666666667
+              },
+              "accuracy_cross_minus_same": 0.0,
+              "mean_absolute_bias": 0.375
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.5,
+                "target0": 1.0,
+                "target1": 0.0,
+                "auc": 0.875,
+                "second_rate": 0.0,
+                "absolute_bias": 0.5
+              },
+              "late": {
+                "accuracy": 0.25,
+                "target0": 0.5,
+                "target1": 0.0,
+                "auc": 0.0,
+                "second_rate": 0.25,
+                "absolute_bias": 0.25
+              },
+              "accuracy_cross_minus_same": -0.25,
+              "mean_absolute_bias": 0.375
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 10,
+          "fit_phase": "late",
+          "session_counts": [
+            3,
+            2,
+            1,
+            2
+          ],
+          "balanced_quota": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "natural_quota": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.625,
+                "target0": 0.75,
+                "target1": 0.5,
+                "auc": 0.75,
+                "second_rate": 0.375,
+                "absolute_bias": 0.20833333333333334
+              },
+              "late": {
+                "accuracy": 0.041666666666666664,
+                "target0": 0.0,
+                "target1": 0.08333333333333333,
+                "auc": 0.0,
+                "second_rate": 0.5416666666666666,
+                "absolute_bias": 0.041666666666666664
+              },
+              "accuracy_cross_minus_same": 0.5833333333333334,
+              "mean_absolute_bias": 0.125
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.625,
+                "target0": 0.75,
+                "target1": 0.5,
+                "auc": 0.75,
+                "second_rate": 0.375,
+                "absolute_bias": 0.125
+              },
+              "late": {
+                "accuracy": 0.375,
+                "target0": 0.0,
+                "target1": 0.75,
+                "auc": 0.0,
+                "second_rate": 0.875,
+                "absolute_bias": 0.375
+              },
+              "accuracy_cross_minus_same": 0.25,
+              "mean_absolute_bias": 0.25
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        }
+      ]
+    },
+    "p1063_carrot_cucumber_calibration": {
+      "panels": {
+        "n_cases": 3,
+        "arms": {
+          "balanced": {
+            "early": {
+              "accuracy": 0.5277777777777778,
+              "target0": 0.38888888888888884,
+              "target1": 0.6666666666666666,
+              "auc": 0.5833333333333334,
+              "second_rate": 0.6388888888888888,
+              "absolute_bias": 0.25
+            },
+            "late": {
+              "accuracy": 0.4166666666666667,
+              "target0": 0.1111111111111111,
+              "target1": 0.7222222222222222,
+              "auc": 0.38888888888888884,
+              "second_rate": 0.8055555555555555,
+              "absolute_bias": 0.4166666666666667
+            },
+            "accuracy_cross_minus_same": 0.11111111111111112,
+            "mean_absolute_bias": 0.3333333333333333
+          },
+          "natural": {
+            "early": {
+              "accuracy": 0.4583333333333333,
+              "target0": 0.3333333333333333,
+              "target1": 0.5833333333333334,
+              "auc": 0.5925925925925926,
+              "second_rate": 0.625,
+              "absolute_bias": 0.2546296296296296
+            },
+            "late": {
+              "accuracy": 0.49074074074074076,
+              "target0": 0.3148148148148148,
+              "target1": 0.6666666666666666,
+              "auc": 0.5,
+              "second_rate": 0.6759259259259259,
+              "absolute_bias": 0.32407407407407407
+            },
+            "accuracy_cross_minus_same": 0.19907407407407407,
+            "mean_absolute_bias": 0.28935185185185186
+          }
+        },
+        "effect": {
+          "accuracy_cross_minus_same": {
+            "mean": -0.08796296296296295,
+            "lower": 1,
+            "higher": 2,
+            "equal": 0
+          },
+          "mean_absolute_bias": {
+            "mean": 0.04398148148148146,
+            "lower": 0,
+            "higher": 3,
+            "equal": 0
+          }
+        }
+      },
+      "weighted": {
+        "n_cases": 0
+      },
+      "cases": [
+        {
+          "subject": 7,
+          "fit_phase": "early",
+          "session_counts": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "natural_quota": [
+            0,
+            2,
+            3,
+            1
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.5,
+                "target0": 0.3333333333333333,
+                "target1": 0.6666666666666666,
+                "auc": 0.5833333333333334,
+                "second_rate": 0.6666666666666666,
+                "absolute_bias": 0.16666666666666666
+              },
+              "late": {
+                "accuracy": 0.5,
+                "target0": 0.0,
+                "target1": 1.0,
+                "auc": 0.4583333333333333,
+                "second_rate": 1.0,
+                "absolute_bias": 0.5
+              },
+              "accuracy_cross_minus_same": 0.0,
+              "mean_absolute_bias": 0.3333333333333333
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.25,
+                "target0": 0.0,
+                "target1": 0.5,
+                "auc": 0.5,
+                "second_rate": 0.75,
+                "absolute_bias": 0.25
+              },
+              "late": {
+                "accuracy": 0.625,
+                "target0": 0.25,
+                "target1": 1.0,
+                "auc": 0.75,
+                "second_rate": 0.875,
+                "absolute_bias": 0.375
+              },
+              "accuracy_cross_minus_same": 0.375,
+              "mean_absolute_bias": 0.3125
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 7,
+          "fit_phase": "late",
+          "session_counts": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "balanced_quota": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "natural_quota": null,
+          "status": "originally_balanced",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 8,
+          "fit_phase": "early",
+          "session_counts": [
+            2,
+            4,
+            2,
+            0
+          ],
+          "balanced_quota": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "natural_quota": null,
+          "status": "absent_class_in_session",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 8,
+          "fit_phase": "late",
+          "session_counts": [
+            2,
+            1,
+            2,
+            3
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "natural_quota": [
+            2,
+            0,
+            1,
+            3
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 6,
+              "early": {
+                "accuracy": 0.5833333333333334,
+                "target0": 0.5,
+                "target1": 0.6666666666666666,
+                "auc": 0.5833333333333334,
+                "second_rate": 0.5833333333333334,
+                "absolute_bias": 0.08333333333333333
+              },
+              "late": {
+                "accuracy": 0.25,
+                "target0": 0.0,
+                "target1": 0.5,
+                "auc": 0.20833333333333334,
+                "second_rate": 0.75,
+                "absolute_bias": 0.25
+              },
+              "accuracy_cross_minus_same": 0.33333333333333337,
+              "mean_absolute_bias": 0.16666666666666666
+            },
+            "natural": {
+              "n_subsets": 2,
+              "early": {
+                "accuracy": 0.625,
+                "target0": 0.5,
+                "target1": 0.75,
+                "auc": 0.75,
+                "second_rate": 0.625,
+                "absolute_bias": 0.125
+              },
+              "late": {
+                "accuracy": 0.375,
+                "target0": 0.25,
+                "target1": 0.5,
+                "auc": 0.25,
+                "second_rate": 0.625,
+                "absolute_bias": 0.125
+              },
+              "accuracy_cross_minus_same": 0.25,
+              "mean_absolute_bias": 0.125
+            }
+          },
+          "weighted": {},
+          "fit_trials": 12
+        },
+        {
+          "subject": 9,
+          "fit_phase": "early",
+          "session_counts": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "balanced_quota": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "natural_quota": null,
+          "status": "originally_balanced",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 9,
+          "fit_phase": "late",
+          "session_counts": [
+            4,
+            2,
+            0,
+            2
+          ],
+          "balanced_quota": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "natural_quota": null,
+          "status": "absent_class_in_session",
+          "parity_max": 0.0
+        },
+        {
+          "subject": 10,
+          "fit_phase": "early",
+          "session_counts": [
+            1,
+            3,
+            3,
+            1
+          ],
+          "balanced_quota": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "natural_quota": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "status": "eligible",
+          "parity_max": 0.0,
+          "panels": {
+            "balanced": {
+              "n_subsets": 9,
+              "early": {
+                "accuracy": 0.5,
+                "target0": 0.3333333333333333,
+                "target1": 0.6666666666666666,
+                "auc": 0.5833333333333334,
+                "second_rate": 0.6666666666666666,
+                "absolute_bias": 0.5
+              },
+              "late": {
+                "accuracy": 0.5,
+                "target0": 0.3333333333333333,
+                "target1": 0.6666666666666666,
+                "auc": 0.5,
+                "second_rate": 0.6666666666666666,
+                "absolute_bias": 0.5
+              },
+              "accuracy_cross_minus_same": 0.0,
+              "mean_absolute_bias": 0.5
+            },
+            "natural": {
+              "n_subsets": 9,
+              "early": {
+                "accuracy": 0.5,
+                "target0": 0.5,
+                "target1": 0.5,
+                "auc": 0.5277777777777778,
+                "second_rate": 0.5,
+                "absolute_bias": 0.3888888888888889
+              },
+              "late": {
+                "accuracy": 0.4722222222222222,
+                "target0": 0.4444444444444444,
+                "target1": 0.5,
+                "auc": 0.5,
+                "second_rate": 0.5277777777777778,
+                "absolute_bias": 0.4722222222222222
+              },
+              "accuracy_cross_minus_same": -0.02777777777777779,
+              "mean_absolute_bias": 0.4305555555555556
+            }
+          },
+          "weighted": {},
+          "fit_trials": 8
+        },
+        {
+          "subject": 10,
+          "fit_phase": "late",
+          "session_counts": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "balanced_quota": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "natural_quota": null,
+          "status": "originally_balanced",
+          "parity_max": 0.0
+        }
+      ]
+    }
+  },
+  "source_hashes": {
+    "p1062_lemon_lime_calibration": "71a042d74b431c7d14e66ffed7d1d8837b1e42f4d68afd1728cc0f8fac531bfb",
+    "p1063_carrot_cucumber_calibration": "5d3db6174370fab76c13c1d9a957bace242710eba72a1e902a20a51cfe4230f7"
+  },
+  "additional_sha256": "c71b2d8b0d32c8c6556d61141b336654af53fed8604ecfd1895558574de78f45"
+}

@@ -1,0 +1,433 @@
+{
+  "by_target": {
+    "lemon": {
+      "n": 8,
+      "correct": 8,
+      "correct_pass": 2,
+      "wrong_pass": 0
+    },
+    "lime": {
+      "n": 8,
+      "correct": 3,
+      "correct_pass": 1,
+      "wrong_pass": 0
+    }
+  },
+  "by_subject": {
+    "7": {
+      "correct": 3,
+      "n": 4
+    },
+    "8": {
+      "correct": 3,
+      "n": 4
+    },
+    "9": {
+      "correct": 3,
+      "n": 4
+    },
+    "10": {
+      "correct": 2,
+      "n": 4
+    }
+  },
+  "good_subjects": {
+    "lemon": [
+      "8",
+      "9"
+    ],
+    "lime": [
+      "9"
+    ]
+  },
+  "brier": 0.18663548284050482,
+  "within_subject_auc": 0.625,
+  "gates": {
+    "class_both": false,
+    "subjects": true,
+    "auc": true,
+    "confidence_both": false
+  },
+  "open_physical": false,
+  "folds": [
+    {
+      "subject": "7",
+      "held": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "7",
+      "held": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "multiplier": 1
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "multiplier": 1
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "multiplier": 8
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "multiplier": 16
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "multiplier": 1
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "multiplier": 2
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "08068.jpg",
+          0
+        ],
+        [
+          "08202.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "08062.jpg",
+          0
+        ],
+        [
+          "08201.jpg",
+          1
+        ]
+      ],
+      "multiplier": 2
+    }
+  ],
+  "outcomes": [
+    {
+      "subject": "7",
+      "image": "08062.jpg",
+      "target": "lemon",
+      "margin": -0.597314335941193,
+      "q": 0.42588578240783703,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "08201.jpg",
+      "target": "lime",
+      "margin": -0.06925559099181852,
+      "q": 0.4913439160565434,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "08068.jpg",
+      "target": "lemon",
+      "margin": -0.529845858794459,
+      "q": 0.37055283973908537,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "08202.jpg",
+      "target": "lime",
+      "margin": 0.38413511218340024,
+      "q": 0.5948700532994697,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "08062.jpg",
+      "target": "lemon",
+      "margin": -0.757096061066987,
+      "q": 0.31927707454907794,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "08201.jpg",
+      "target": "lime",
+      "margin": -0.5448547229941576,
+      "q": 0.36705897439262297,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "08068.jpg",
+      "target": "lemon",
+      "margin": -0.5531896235877867,
+      "q": 0.011826482758585256,
+      "correct": true,
+      "passed": true
+    },
+    {
+      "subject": "8",
+      "image": "08202.jpg",
+      "target": "lime",
+      "margin": 0.1340081561906509,
+      "q": 0.7449894707403943,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "08062.jpg",
+      "target": "lemon",
+      "margin": -0.45960446487498585,
+      "q": 0.0006398278062262934,
+      "correct": true,
+      "passed": true
+    },
+    {
+      "subject": "9",
+      "image": "08201.jpg",
+      "target": "lime",
+      "margin": 0.09900728024703653,
+      "q": 0.8297867226815377,
+      "correct": true,
+      "passed": true
+    },
+    {
+      "subject": "9",
+      "image": "08068.jpg",
+      "target": "lemon",
+      "margin": -0.26449423284694173,
+      "q": 0.434259248910896,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "08202.jpg",
+      "target": "lime",
+      "margin": -0.6760856388927454,
+      "q": 0.33713550662743247,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "08062.jpg",
+      "target": "lemon",
+      "margin": -0.04295792335225243,
+      "q": 0.4785342408833049,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "08201.jpg",
+      "target": "lime",
+      "margin": -0.06308733334086218,
+      "q": 0.4684981148678061,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "08068.jpg",
+      "target": "lemon",
+      "margin": -0.045198702778781394,
+      "q": 0.4774160256213475,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "08202.jpg",
+      "target": "lime",
+      "margin": -0.05938490238703625,
+      "q": 0.47034240377582104,
+      "correct": false,
+      "passed": false
+    }
+  ],
+  "margins_sha256": "744e89852a72490e0a1daa35e0a16f0e19331dd6eb92af0d89e392d3ae332066"
+}

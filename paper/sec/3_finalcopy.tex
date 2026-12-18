@@ -1,0 +1,93 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Strict-holdout concept identification}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/decoding_accuracy.pdf}
+  \caption{Two-read accuracy under disjoint image and session holdouts. Only cereal/milk clearly exceeds chance with balanced per-class support; the three newer pairs have class bias or below-chance accuracy. Dashed line: 50\% chance.}
+  \label{fig:accuracy}
+\end{figure}
+
+\begin{table}[t]
+  \caption{Strict dual-holdout results by concept pair. ``Correct gate / wrong gate'' counts test items crossing the 0.80 posterior threshold. n/a denotes that calibration was not yet evaluated for that pair.}
+  \label{tab:pairs}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    Pair & Corr. & AUC & CG & WG & Brier \\
+    \midrule
+    Cereal/milk & 15/16 & 1.000 & n/a & n/a & n/a \\
+    Lemon/lime & 11/16 & 0.625 & 3 & 0 & 0.1866 \\
+    Carrot/cucumber & 6/16 & 0.4375 & 0 & 1 & 0.2937 \\
+    Chips/teapot & 13/32 & 0.4219 & 0 & 0 & 0.2507 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\Cref{fig:accuracy,tab:pairs} summarize the dual-holdout results. Cereal/milk gives 15/16 correct under the subject-specific decoder, versus 8/16 for a cross-subject decoder with the same number of training trials~\cite{p1061}. This is the only tested pair with strong per-class support: cereal 7/8 and milk 8/8. The result is descriptive; its calibration gate and execution benefit were not yet established.
+
+The three subsequent pairs fail. Lemon/lime reaches 11/16 but only 3/8 for lime; three correct gate crossings all come from one lime image and one subject~\cite{p1062}. Carrot/cucumber reaches 6/16 with carrot 0/8 and one high-confidence error~\cite{p1063}. Chips/teapot, constructed with balanced images and trials per subject and session, reaches 13/32 with AUC 0.4219 and no gate crossings~\cite{p1066}. Thus the positive result is pair-specific rather than a general property of the readout.
+
+\subsection{Session and image identity confounds}
+
+\begin{table}[t]
+  \caption{Session-crossing results for two fixed-image pairs (P1064). Early = sessions 1--2; late = sessions 3--4. Cross-range fitting is consistently at least as good as same-range fitting.}
+  \label{tab:session}
+  \centering
+  \small
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    Fit/test & \multicolumn{2}{c}{Lemon/lime} & \multicolumn{2}{c}{Carrot/cucumber} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+    & Correct & AUC & Correct & AUC \\
+    \midrule
+    Early/early & 4/16 & 0.4375 & 5/16 & 0.4375 \\
+    Early/late & 11/16 & 0.6250 & 6/16 & 0.4375 \\
+    Late/early & 12/16 & 0.8125 & 9/16 & 0.6250 \\
+    Late/late & 7/16 & 0.4375 & 4/16 & 0.1875 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+With fixed test images, changing the fitting session from early to late improves both pairs on the early test range (\cref{tab:session}). For lemon/lime, eight of sixteen early-test items change from wrong to right and none degrade; for carrot/cucumber, six improve and two degrade. The effect is not explained by a simple ``later is easier'' rule, because late/late is the worst cell for both pairs.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/session_control.pdf}
+  \caption{P1067 same-session positive control on chips/teapot. Same-session training gives 7/24 correct, below cross-session training (14/24) and the historical full model (11/24). All three arms fail the preregistered class-balance, subject, and AUC gates.}
+  \label{fig:sessioncontrol}
+\end{figure}
+
+Balancing actual-session class counts does not remove the bias. In a matched training-size comparison, the cross-range advantage for lemon/lime drops from 24.54 to 21.99 points and for carrot/cucumber from 19.91 to 11.11 points, but absolute prediction bias decreases for lemon/lime and increases for carrot/cucumber~\cite{p1065}. A fixed-image fractional-weight sensitivity gives identical accuracy and bias for fully balanced and half-strength imbalanced quotas. The same-session control is decisive: when training and testing use the same actual session but disjoint images, accuracy falls to 7/24 with AUC 0.25; cross-session training reaches 14/24 with AUC 0.417; the historical full model reaches 11/24 with AUC 0.500~\cite{p1067}. Session matching therefore cannot be used as a remedy without independent validation.
+
+\subsection{From decoded preference to robot execution}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../figures/execution_gap.pdf}
+  \caption{Interface-level selection gain, closed-loop strict-cabinet gain, and fresh-scene allocation gain. The positive interface number does not transfer to executed task success.}
+  \label{fig:executiongap}
+\end{figure}
+
+The interface-level result remains the strongest positive number: reweighting frozen action outcomes by decoded EEG preference improves selection by +13.76 points (P452; +13.40 in the P456 sensitivity check). However, the first true closed-loop prospective test gave a strict-cabinet net gain of 0 points (P897). Mechanism analysis found that only 6 of 32 existing layouts contain a preference-reversal region where changing the command could change the outcome; in the other layouts the actuator preference is fixed or both commands are equivalent~\cite{p907}.
+
+The latest allocation line was tested with a preregistered fresh-scene replication. On 12 new layouts and 38,400 replay cells, fixed rereading, allocation-only, and protected-allocation losses were 44.8505, 44.7870, and 44.9964 ($\times 100$), respectively. The preregistered primary comparison (allocation-only versus fixed) passed both gates by 0.0635 points, but the effect was smaller than the scene-level noise and the per-target can loss worsened by 0.185 points. The protected arm failed the total-loss gate. Scaling the four-read decoder from two to six subjects improved Brier from 0.29114 to 0.23989 and reduced wrong gate crossings from 6 to 1, but the per-target execution gate still failed when first-read weights changed. Holding the first-read decoder fixed, the same six-subject four-read model reduced total loss by 0.68 points relative to a two-subject four-read model~\cite{p1047}; this is a same-sample ablation, not a new closed-loop gain. Across archived positive and negative candidates, the post-hoc ranking upper bound was only 0.17--0.23 points~\cite{p1050}.
+
+\section{Discussion}
+\label{sec:discussion}
+
+The results support three conclusions. First, a subject-specific decoder can learn a strict dual-holdout concept pair, but success is not stable across pairs. The cereal/milk result is large, while lemon/lime, carrot/cucumber, and chips/teapot show class bias, low AUC, or no high-confidence coverage. Second, session and image identity are not neutral nuisance variables: cross-session fitting can outperform same-session fitting, and session balancing does not consistently reduce bias. Third, downstream decision rules cannot create information that the decoder does not provide. Interface-level weighting and same-sample allocation gains remain useful diagnostics, but they are not method-level gains.
+
+Several limitations bound the claims. Only four test subjects and four concepts per pair were used in the strict-holdout development batches; paired AUC shares subjects and images and is not an independent-sample statistic. EEG event markers rely on BIDS events and stimulus sequences without independent photodiode verification. The public dataset uses a fixed stimulus protocol, so exact replication of class balance is not always possible. Finally, robot replay uses frozen endpoints, not new executions under the EEG-selected command.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We evaluated EEG decoding for robot command disambiguation under strict image- and session-holdout conditions and linked the decoder results to downstream execution. A positive pair (15/16) demonstrates that the signal is real, but three newer pairs fail and no pair supports a deployable 0.80 gate. Session matching and class balancing did not resolve the failure. At the execution layer, a large interface-level gain and a small preregistered replay gain do not establish closed-loop improvement. Future work should increase subject and concept coverage, add independent event timing verification, and preregister closed-loop endpoints before optimizing decision rules.
+
+\paragraph{Code and data.}
+Code, protocols, and summarized result JSONs are available at \url{https://github.com/ChunjiZhao/eeg-command-holdout}.

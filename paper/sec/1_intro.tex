@@ -1,0 +1,20 @@
+\section{Introduction}
+\label{sec:intro}
+
+A service robot that hears ``put the bowl into the cabinet'' may face two visually similar candidates. Vision-language-action (VLA) policies can select actions from language and images~\cite{rt22023,octo2024,pi02024}, but they do not observe the user's private referential intent. EEG offers a complementary channel: the user's neural response to a pictured candidate may indicate which object they meant. This motivates EEG-assisted command disambiguation, in which a decoded preference reweights candidate commands before execution.
+
+However, two different quantities are often conflated. An \emph{interface-level selection gain} measures how much better an action outcome would be if candidate weights followed EEG rather than a uniform baseline, while the action outcomes themselves are frozen. A \emph{method-level closed-loop gain} requires new robot execution under the changed weights and a strict task metric. In our earlier work, the interface-level gain was reproducible (up to +13.76 percentage points), but the closed-loop strict-cabinet gain remained zero. Explaining this gap is the central question of this paper.
+
+The latest project direction therefore moved from decision-rule engineering to the decoder itself. If the EEG decoder cannot identify the intended concept on unseen images and sessions, no downstream allocation rule can recover a reliable gain. We study this question with strict dual holdouts: training and test images are disjoint, and training and test recording sessions are disjoint. We further test whether matching the recording session reduces or increases the readout, a control that isolates session identity from image identity.
+
+\paragraph{Contributions.}
+(1) We formulate a preregistered evaluation protocol for EEG-assisted disambiguation that separates interface gain, decoder gain, and closed-loop gain. (2) We report a complete strict-holdout study over four concept pairs, including one positive pair and three failures, and show that high-confidence coverage is absent in every failure case. (3) We provide a same-session positive control showing that cross-session training can outperform same-session training, contradicting a simple domain-shift explanation. (4) We connect these decoder results to downstream robot replay and show that a 12-scene fresh-scene replication shrinks the apparent execution benefit to near zero.
+
+\section{Related Work}
+\label{sec:related}
+
+EEG-based brain-computer interfaces translate neural activity into control signals~\cite{wolpaw2002}, and standard preprocessing and analysis pipelines make event-related decoding routine~\cite{delorme2004}. Decoding of visual object categories from EEG has been studied with multivariate patterns~\cite{grootswagers2017}, and large public datasets such as THINGS-EEG2 enable concept-level experiments~\cite{things2024,nemar2024}. Our work differs in evaluation target: we ask whether a decoded concept can be trusted under simultaneous image and session holdouts and whether it changes robot task success.
+
+Generalist robot policies improve manipulation from language and vision~\cite{rt22023,octo2024,pi02024}, but they are not conditioned on user intent. Prior work on EEG--robot interaction often reports classification accuracy on a fixed stimulus set. We instead treat the decoder as one component of a decision pipeline and require three levels of evidence: semantic identification, confidence calibration, and executed task outcome.
+
+Decision-rule interventions such as confidence gating and rereading allocation can only redistribute a fixed budget. As we show, when the decoder's class support is narrow, such interventions either do not trigger or select harmful candidates. This motivates evaluating the decoder before optimizing the policy around it.

@@ -1,0 +1,1052 @@
+{
+  "words": [
+    "chips",
+    "teapot"
+  ],
+  "arms": {
+    "same_session": {
+      "correct": 7,
+      "n": 24,
+      "by_target": {
+        "chips": {
+          "n": 12,
+          "correct": 2,
+          "second": 10
+        },
+        "teapot": {
+          "n": 12,
+          "correct": 5,
+          "second": 5
+        }
+      },
+      "by_subject": {
+        "7": {
+          "n": 4,
+          "correct": 2
+        },
+        "8": {
+          "n": 8,
+          "correct": 0
+        },
+        "9": {
+          "n": 8,
+          "correct": 3
+        },
+        "10": {
+          "n": 4,
+          "correct": 2
+        }
+      },
+      "by_session": {
+        "3": {
+          "n": 12,
+          "correct": 3
+        },
+        "4": {
+          "n": 12,
+          "correct": 4
+        }
+      },
+      "auc": 0.25,
+      "auc_comparisons": 24,
+      "gates": {
+        "coverage": true,
+        "classes": false,
+        "people": false,
+        "auc": false
+      },
+      "descriptive_pass": false
+    },
+    "cross_session": {
+      "correct": 14,
+      "n": 24,
+      "by_target": {
+        "chips": {
+          "n": 12,
+          "correct": 9,
+          "second": 3
+        },
+        "teapot": {
+          "n": 12,
+          "correct": 5,
+          "second": 5
+        }
+      },
+      "by_subject": {
+        "7": {
+          "n": 4,
+          "correct": 3
+        },
+        "8": {
+          "n": 8,
+          "correct": 5
+        },
+        "9": {
+          "n": 8,
+          "correct": 4
+        },
+        "10": {
+          "n": 4,
+          "correct": 2
+        }
+      },
+      "by_session": {
+        "3": {
+          "n": 12,
+          "correct": 8
+        },
+        "4": {
+          "n": 12,
+          "correct": 6
+        }
+      },
+      "auc": 0.4166666666666667,
+      "auc_comparisons": 24,
+      "gates": {
+        "coverage": true,
+        "classes": false,
+        "people": false,
+        "auc": false
+      },
+      "descriptive_pass": false
+    },
+    "historical_full": {
+      "correct": 11,
+      "n": 24,
+      "by_target": {
+        "chips": {
+          "n": 12,
+          "correct": 7,
+          "second": 5
+        },
+        "teapot": {
+          "n": 12,
+          "correct": 4,
+          "second": 4
+        }
+      },
+      "by_subject": {
+        "7": {
+          "n": 4,
+          "correct": 2
+        },
+        "8": {
+          "n": 8,
+          "correct": 5
+        },
+        "9": {
+          "n": 8,
+          "correct": 2
+        },
+        "10": {
+          "n": 4,
+          "correct": 2
+        }
+      },
+      "by_session": {
+        "3": {
+          "n": 12,
+          "correct": 5
+        },
+        "4": {
+          "n": 12,
+          "correct": 6
+        }
+      },
+      "auc": 0.5,
+      "auc_comparisons": 24,
+      "gates": {
+        "coverage": true,
+        "classes": false,
+        "people": false,
+        "auc": false
+      },
+      "descriptive_pass": false
+    }
+  },
+  "paired_cross_to_same": {
+    "0:0": 7,
+    "1:0": 10,
+    "1:1": 4,
+    "0:1": 3
+  },
+  "panels": [
+    {
+      "subject": 7,
+      "test_session": 3,
+      "early_session": 2,
+      "k": 1,
+      "fit_images": {
+        "chips": [
+          "02948.jpg"
+        ],
+        "teapot": [
+          "14548.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02946.jpg",
+          "02947.jpg"
+        ],
+        "teapot": [
+          "14543.jpg",
+          "14544.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 1.0,
+          "auc_pairs": 4,
+          "predicted_second": 4,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.14260868443421823,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.9619666501693124,
+              "correct": false
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.1362679741698692,
+              "correct": true
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.2933084926712062,
+              "correct": true
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 3,
+          "n": 4,
+          "auc_wins": 2.0,
+          "auc_pairs": 4,
+          "predicted_second": 3,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.7916565314084255,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.3565657601301593,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.5395312115143113,
+              "correct": true
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.20871356348835102,
+              "correct": true
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 2.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.7194948506315214,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -1.2933235670133905,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.6485827444501453,
+              "correct": true
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.05961020962817509,
+              "correct": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subject": 8,
+      "test_session": 3,
+      "early_session": 2,
+      "k": 1,
+      "fit_images": {
+        "chips": [
+          "02944.jpg"
+        ],
+        "teapot": [
+          "14542.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02940.jpg",
+          "02942.jpg"
+        ],
+        "teapot": [
+          "14540.jpg",
+          "14546.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 0,
+          "n": 4,
+          "auc_wins": 0.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.30893637815525954,
+              "correct": false
+            },
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 1.016830028541012,
+              "correct": false
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -1.1808595765069567,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.7128880026987878,
+              "correct": false
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 3,
+          "n": 4,
+          "auc_wins": 3.0,
+          "auc_pairs": 4,
+          "predicted_second": 3,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.8733472925410879,
+              "correct": false
+            },
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -1.1245166604106553,
+              "correct": true
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.08054976397626823,
+              "correct": true
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.9431020678107911,
+              "correct": true
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 3,
+          "n": 4,
+          "auc_wins": 3.0,
+          "auc_pairs": 4,
+          "predicted_second": 3,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.07608084541277474,
+              "correct": false
+            },
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -1.128047677205552,
+              "correct": true
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.29139755260294986,
+              "correct": true
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.032751110961515784,
+              "correct": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subject": 8,
+      "test_session": 4,
+      "early_session": 1,
+      "k": 1,
+      "fit_images": {
+        "chips": [
+          "02948.jpg"
+        ],
+        "teapot": [
+          "14548.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02946.jpg",
+          "02947.jpg"
+        ],
+        "teapot": [
+          "14543.jpg",
+          "14544.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 0,
+          "n": 4,
+          "auc_wins": 0.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.5614470517782524,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.02828104101243828,
+              "correct": false
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.2553616206359194,
+              "correct": false
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.8731661679034611,
+              "correct": false
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 2.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.12149917986924524,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.22398233857487948,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.22774852912383345,
+              "correct": false
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.12915669452384168,
+              "correct": true
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 3.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.14794092587198493,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.46849685552465026,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.25542541216146913,
+              "correct": true
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.3684780129972428,
+              "correct": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subject": 9,
+      "test_session": 3,
+      "early_session": 1,
+      "k": 1,
+      "fit_images": {
+        "chips": [
+          "02944.jpg"
+        ],
+        "teapot": [
+          "14548.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02942.jpg",
+          "02947.jpg"
+        ],
+        "teapot": [
+          "14540.jpg",
+          "14546.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 1,
+          "n": 4,
+          "auc_wins": 1.0,
+          "auc_pairs": 4,
+          "predicted_second": 3,
+          "rows": [
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 1.4790775875580064,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.2523540691328186,
+              "correct": false
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.48473656869950843,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.779837027847797,
+              "correct": true
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 2.0,
+          "auc_pairs": 4,
+          "predicted_second": 0,
+          "rows": [
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -1.2522898412297732,
+              "correct": true
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.33705512240448626,
+              "correct": true
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.37521445237245576,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.8045796593453585,
+              "correct": false
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 0,
+          "n": 4,
+          "auc_wins": 0.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02942.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.35101589638424535,
+              "correct": false
+            },
+            {
+              "image": "02947.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.07653999281997728,
+              "correct": false
+            },
+            {
+              "image": "14540.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.3064544779126162,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.2972879749971656,
+              "correct": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subject": 9,
+      "test_session": 4,
+      "early_session": 2,
+      "k": 2,
+      "fit_images": {
+        "chips": [
+          "02948.jpg",
+          "02943.jpg"
+        ],
+        "teapot": [
+          "14542.jpg",
+          "14545.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02940.jpg",
+          "02946.jpg"
+        ],
+        "teapot": [
+          "14543.jpg",
+          "14544.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 1.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.6017847743415711,
+              "correct": true
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.6683255599182272,
+              "correct": false
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.5504259940244197,
+              "correct": true
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -1.1257908429363328,
+              "correct": false
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 1.0,
+          "auc_pairs": 4,
+          "predicted_second": 0,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.3027670242838546,
+              "correct": true
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.11186057683820856,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.18869652682825902,
+              "correct": false
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.40370571871156274,
+              "correct": false
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 3.0,
+          "auc_pairs": 4,
+          "predicted_second": 0,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.34041387370628007,
+              "correct": true
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.2078444327403895,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.06346633930774104,
+              "correct": false
+            },
+            {
+              "image": "14544.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.2708483569273268,
+              "correct": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subject": 10,
+      "test_session": 4,
+      "early_session": 2,
+      "k": 2,
+      "fit_images": {
+        "chips": [
+          "02944.jpg",
+          "02949.jpg"
+        ],
+        "teapot": [
+          "14549.jpg",
+          "14545.jpg"
+        ]
+      },
+      "held_images": {
+        "chips": [
+          "02940.jpg",
+          "02946.jpg"
+        ],
+        "teapot": [
+          "14543.jpg",
+          "14546.jpg"
+        ]
+      },
+      "arms": {
+        "same_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 3.0,
+          "auc_pairs": 4,
+          "predicted_second": 2,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": 0.384234836438798,
+              "correct": false
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -2.345594162216524,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": 0.9268447811175269,
+              "correct": true
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.04233503286625748,
+              "correct": false
+            }
+          ]
+        },
+        "cross_session": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 0.0,
+          "auc_pairs": 4,
+          "predicted_second": 0,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.13574871951803405,
+              "correct": true
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.10344875681591331,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.13817146423591714,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.13653223807144532,
+              "correct": false
+            }
+          ]
+        },
+        "historical_full": {
+          "correct": 2,
+          "n": 4,
+          "auc_wins": 1.0,
+          "auc_pairs": 4,
+          "predicted_second": 0,
+          "rows": [
+            {
+              "image": "02940.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.15398355365435212,
+              "correct": true
+            },
+            {
+              "image": "02946.jpg",
+              "target": "chips",
+              "label": 0,
+              "margin": -0.08727106923144598,
+              "correct": true
+            },
+            {
+              "image": "14543.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.16154851348810112,
+              "correct": false
+            },
+            {
+              "image": "14546.jpg",
+              "target": "teapot",
+              "label": 1,
+              "margin": -0.14529598265401852,
+              "correct": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "missing": [
+    {
+      "subject": 7,
+      "test_session": 4,
+      "early_options": [
+        {
+          "session": 1,
+          "images": {
+            "chips": [
+              "02944.jpg",
+              "02943.jpg"
+            ],
+            "teapot": []
+          }
+        },
+        {
+          "session": 2,
+          "images": {
+            "chips": [],
+            "teapot": [
+              "14542.jpg"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subject": 10,
+      "test_session": 3,
+      "early_options": [
+        {
+          "session": 1,
+          "images": {
+            "chips": [
+              "02948.jpg"
+            ],
+            "teapot": []
+          }
+        },
+        {
+          "session": 2,
+          "images": {
+            "chips": [],
+            "teapot": []
+          }
+        }
+      ]
+    }
+  ],
+  "previous_features_sha256": "a60586eeb074a2189690ec6bfba9f5e1b76b6b081f191b30ad947c783f2cd34f",
+  "new_features_sha256": "cc9ed394436ca609a4d0e62d4e06fbfb7dfc1f59c58af2afb3be99e3a8c587b9"
+}

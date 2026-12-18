@@ -1,0 +1,428 @@
+{
+  "by_target": {
+    "carrot": {
+      "n": 8,
+      "correct": 0,
+      "correct_pass": 0,
+      "wrong_pass": 1
+    },
+    "cucumber": {
+      "n": 8,
+      "correct": 6,
+      "correct_pass": 0,
+      "wrong_pass": 0
+    }
+  },
+  "by_subject": {
+    "7": {
+      "correct": 2,
+      "n": 4
+    },
+    "8": {
+      "correct": 2,
+      "n": 4
+    },
+    "9": {
+      "correct": 0,
+      "n": 4
+    },
+    "10": {
+      "correct": 2,
+      "n": 4
+    }
+  },
+  "good_subjects": {
+    "carrot": [],
+    "cucumber": []
+  },
+  "brier": 0.2937213215592794,
+  "within_subject_auc": 0.4375,
+  "gates": {
+    "class_both": false,
+    "subjects": false,
+    "auc": false,
+    "confidence_both": false
+  },
+  "open_physical": false,
+  "folds": [
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "multiplier": 1
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02473.jpg",
+          0
+        ],
+        [
+          "03979.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02475.jpg",
+          0
+        ],
+        [
+          "03975.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    }
+  ],
+  "outcomes": [
+    {
+      "subject": "7",
+      "image": "02475.jpg",
+      "target": "carrot",
+      "margin": 0.5029216726880366,
+      "q": 0.5625360297795264,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "03975.jpg",
+      "target": "cucumber",
+      "margin": 0.49368975068259446,
+      "q": 0.5613997654405861,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "02473.jpg",
+      "target": "carrot",
+      "margin": 0.06049883768091743,
+      "q": 0.5075617781160983,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "03979.jpg",
+      "target": "cucumber",
+      "margin": 0.24504178926937048,
+      "q": 0.5305919642894528,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02475.jpg",
+      "target": "carrot",
+      "margin": 0.8750566946421248,
+      "q": 0.6076699280585801,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "03975.jpg",
+      "target": "cucumber",
+      "margin": 0.36868507070269707,
+      "q": 0.5459555683225383,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02473.jpg",
+      "target": "carrot",
+      "margin": 0.4924877361996056,
+      "q": 0.5612517739294771,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "03979.jpg",
+      "target": "cucumber",
+      "margin": 0.9284060914298653,
+      "q": 0.6140107805527747,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02475.jpg",
+      "target": "carrot",
+      "margin": 2.19812886789503,
+      "q": 0.9000813567167046,
+      "correct": false,
+      "passed": true
+    },
+    {
+      "subject": "9",
+      "image": "03975.jpg",
+      "target": "cucumber",
+      "margin": -0.2464191691296761,
+      "q": 0.4387050589675363,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02473.jpg",
+      "target": "carrot",
+      "margin": 0.23214938395949028,
+      "q": 0.5289861353102656,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "03979.jpg",
+      "target": "cucumber",
+      "margin": -0.15637651721657808,
+      "q": 0.4804628875220572,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02475.jpg",
+      "target": "carrot",
+      "margin": 0.02218977365122926,
+      "q": 0.502773693253798,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "03975.jpg",
+      "target": "cucumber",
+      "margin": 0.020470224959425902,
+      "q": 0.5025587557825565,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02473.jpg",
+      "target": "carrot",
+      "margin": 0.017034200549219003,
+      "q": 0.5021292621971011,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "03979.jpg",
+      "target": "cucumber",
+      "margin": 0.03177134438405448,
+      "q": 0.5039713345329861,
+      "correct": true,
+      "passed": false
+    }
+  ],
+  "margins_sha256": "2ab4e472313bfd97f751a108af74b6147f2ee5956b8fda4066b5a4b75c344d37"
+}

@@ -1,0 +1,22 @@
+\section{Method and Evaluation Protocol}
+\label{sec:method}
+
+\paragraph{Decoder.}
+For each subject, we fit a binary ridge readout on posterior EEG channels. Following the project's frozen configuration, we use 17 posterior channels and eight 40-ms windows spanning 80--400 ms after stimulus onset. Each trial is represented by the flattened channel-by-window vector $x_i\in\mathbb{R}^{d}$, $d=136$. With labels $y_i\in\{0,1\}$ for the two candidate concepts, the decoder solves
+\begin{equation}
+  w = (X^\top X + \lambda I)^{-1} X^\top y,
+  \label{eq:ridge}
+\end{equation}
+where $\lambda$ is fixed before test images are read. Classification uses the sign of the decision margin $m=x^\top w+b$. No VLA or policy network is trained; EEG only supplies candidate weights.
+
+\paragraph{Dual holdout.}
+The central protocol requires both image and session disjointness. Four images per concept are used for fitting in early recording sessions (1--2), and two different images per concept are used for testing in later sessions (3--4). Each image contributes two accepted repetitions. Thus each subject/pair has 16 fitting trials and 8 test trials. For the new chips/teapot pair, the stimulus inventory was additionally balanced so that every subject and actual session has two images and four trials per class. Subjects 15--20 and all confirmation images remain untouched.
+
+\paragraph{Confidence calibration and gate.}
+To convert margins into posteriors, we use Platt scaling with leave-one-subject-out and leave-one-image-pair-out calibration folds. A temperature multiplier is selected from a fixed grid; the largest value found in the reported folds was 16, although most folds selected 0.5. A candidate command switch is allowed only when the calibrated posterior for the decoded target is at least $0.80$. We report both zero-boundary accuracy and gate coverage. The latter is the number of correct and incorrect test items that cross the gate; a method with high accuracy but zero coverage cannot affect execution.
+
+\paragraph{Execution model.}
+For robot replay, we use frozen strict-cabinet endpoints from two commands per layout. Each decision cell has a correct action cost 0, a wrong placement cost 1, and a timeout cost 0.3. A fixed 25\% rereading budget selects a quarter of cells; the baseline rereads uniformly at random. The interface-level intervention compares EEG-weighted versus uniformly weighted frozen outcomes, whereas the method-level intervention re-runs selection with the EEG gate and measures the change in strict-cabinet loss. This separation is essential: the former can be positive even when the latter is zero.
+
+\paragraph{Data and reproducibility.}
+All EEG records come from the public THINGS-EEG2/NEMAR nm000134 collection~\cite{things2024,nemar2024}. The code release contains decoder-analysis scripts, scoring scripts, and summarized JSON results; raw EDF files are not redistributed. Every round freezes image roles, trial indices, and source hashes before reading waveforms. The same-session control (P1067) freezes paired image identities and trial counts before comparing early and same-session training.

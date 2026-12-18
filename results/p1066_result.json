@@ -1,0 +1,1111 @@
+{
+  "words": [
+    "chips",
+    "teapot"
+  ],
+  "by_target": {
+    "chips": {
+      "n": 16,
+      "correct": 9,
+      "correct_pass": 0,
+      "wrong_pass": 0
+    },
+    "teapot": {
+      "n": 16,
+      "correct": 4,
+      "correct_pass": 0,
+      "wrong_pass": 0
+    }
+  },
+  "by_subject": {
+    "7": {
+      "correct": 2,
+      "n": 8
+    },
+    "8": {
+      "correct": 5,
+      "n": 8
+    },
+    "9": {
+      "correct": 2,
+      "n": 8
+    },
+    "10": {
+      "correct": 4,
+      "n": 8
+    }
+  },
+  "by_session": {
+    "3": {
+      "correct": 7,
+      "n": 16
+    },
+    "4": {
+      "correct": 6,
+      "n": 16
+    }
+  },
+  "good_subjects": {
+    "chips": [],
+    "teapot": []
+  },
+  "brier": 0.2507352451714522,
+  "within_subject_auc": 0.421875,
+  "gates": {
+    "class_both": false,
+    "subjects": false,
+    "auc": false,
+    "confidence_both": false
+  },
+  "semantic_pass": false,
+  "confidence_pass": false,
+  "multiplier_counts": {
+    "0.5": 15,
+    "1": 1
+  },
+  "folds": [
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "7",
+      "held": [
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "8",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "multiplier": 1
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "8",
+      "held": [
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "9",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "9",
+      "held": [
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "10"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    },
+    {
+      "subject": "10",
+      "held": [
+        [
+          "02947.jpg",
+          0
+        ],
+        [
+          "14544.jpg",
+          1
+        ]
+      ],
+      "calibration_subjects": [
+        "7",
+        "8",
+        "9"
+      ],
+      "calibration_images": [
+        [
+          "02946.jpg",
+          0
+        ],
+        [
+          "14543.jpg",
+          1
+        ],
+        [
+          "02940.jpg",
+          0
+        ],
+        [
+          "14546.jpg",
+          1
+        ],
+        [
+          "02942.jpg",
+          0
+        ],
+        [
+          "14540.jpg",
+          1
+        ]
+      ],
+      "multiplier": 0.5
+    }
+  ],
+  "outcomes": [
+    {
+      "subject": "7",
+      "image": "02946.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": 0.7194948506315214,
+      "q": 0.5889792914752059,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "14543.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": 0.6485827444501453,
+      "q": 0.5803697349477319,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "02940.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": 0.4030854106099339,
+      "q": 0.5502158130128679,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "14546.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.38736548899435025,
+      "q": 0.4517301153215509,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "02942.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": 0.05719445289868241,
+      "q": 0.5071488194261212,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "14540.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.8789995854892545,
+      "q": 0.3918601650816245,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "02947.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": -1.2933235670133905,
+      "q": 0.21529079390001366,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "7",
+      "image": "14544.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": -0.05961020962817509,
+      "q": 0.4851018588911568,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02946.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": 0.14794092587198493,
+      "q": 0.5184841882835156,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "14543.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": 0.25542541216146913,
+      "q": 0.5318848500491036,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02940.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": 0.07608084541277474,
+      "q": 0.5095089590238276,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "14546.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": 0.032751110961515784,
+      "q": 0.5040937973882762,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02942.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": -1.128047677205552,
+      "q": 0.36261693328190203,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "14540.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": 0.29139755260294986,
+      "q": 0.5363603948783251,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "02947.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": -0.46849685552465026,
+      "q": 0.44170421835083645,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "8",
+      "image": "14544.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.3684780129972428,
+      "q": 0.45407009536866105,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02946.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": -0.2078444327403895,
+      "q": 0.474042802806978,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "14543.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.06346633930774104,
+      "q": 0.4920673732510261,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02940.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": -0.34041387370628007,
+      "q": 0.4575506974498421,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "14546.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": -0.2972879749971656,
+      "q": 0.46290727507614876,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02942.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": 0.35101589638424535,
+      "q": 0.5437647041855516,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "14540.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": -0.3064544779126162,
+      "q": 0.4617679638543226,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "02947.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": 0.07653999281997728,
+      "q": 0.5095663315661078,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "9",
+      "image": "14544.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.2708483569273268,
+      "q": 0.46619560316364,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02946.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": -0.08727106923144598,
+      "q": 0.489092846947196,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "14543.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.16154851348810112,
+      "q": 0.47981740803164247,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02940.jpg",
+      "target": "chips",
+      "session": 4,
+      "margin": -0.15398355365435212,
+      "q": 0.4807615582177541,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "14546.jpg",
+      "target": "teapot",
+      "session": 4,
+      "margin": -0.14529598265401852,
+      "q": 0.4818459857991047,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02942.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": -0.10763404469779386,
+      "q": 0.48654899073774827,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "14540.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": -0.1612843090364755,
+      "q": 0.47985037986582924,
+      "correct": false,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "02947.jpg",
+      "target": "chips",
+      "session": 3,
+      "margin": -0.15451629783432086,
+      "q": 0.48069506412541557,
+      "correct": true,
+      "passed": false
+    },
+    {
+      "subject": "10",
+      "image": "14544.jpg",
+      "target": "teapot",
+      "session": 3,
+      "margin": -0.13647038256418456,
+      "q": 0.4829478179714606,
+      "correct": false,
+      "passed": false
+    }
+  ],
+  "margins_sha256": "a4cee15a94a6dc906a714d46f185df55f0994bb7ed26f6ca5a59f605513d47d6"
+}

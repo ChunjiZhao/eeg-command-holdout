@@ -1,0 +1,1222 @@
+{
+  "sets": [
+    [
+      19440,
+      19456,
+      19542,
+      19558,
+      19572,
+      20021,
+      20032
+    ],
+    [
+      20120,
+      20134,
+      20144,
+      20156,
+      20281,
+      20293
+    ],
+    [
+      20321,
+      20336,
+      22061,
+      22076,
+      22093
+    ]
+  ],
+  "buffer": [
+    [
+      0.24925581180934286,
+      0.5704510160374849
+    ],
+    [
+      0.7507441881906571,
+      0.36727907350806366
+    ]
+  ],
+  "cuts": [
+    2.144738720319778e-07,
+    9.619648523180367e-09
+  ],
+  "tally": {
+    "native": {
+      "fixed": {
+        "n": 22400,
+        "switch": 1334,
+        "loss": 9442.200000000148,
+        "bowl_loss": 6108.000000000516,
+        "bowl_n": 11200,
+        "strict": 6494,
+        "wrong": 6672,
+        "harmful_pass": 616,
+        "beneficial_missed": 7570,
+        "beneficial_possible": 8000,
+        "can_loss": 3334.200000000238,
+        "can_n": 11200
+      },
+      "allocation_only": {
+        "n": 22400,
+        "switch": 1098,
+        "loss": 9163.300000000383,
+        "bowl_loss": 6234.800000000546,
+        "bowl_n": 11200,
+        "strict": 6292,
+        "wrong": 6187,
+        "harmful_pass": 284,
+        "beneficial_missed": 7718,
+        "beneficial_possible": 8000,
+        "can_loss": 2928.500000000161,
+        "can_n": 11200
+      },
+      "gate_only": {
+        "n": 22400,
+        "switch": 48,
+        "loss": 9232.00000000031,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6448,
+        "wrong": 6352,
+        "harmful_pass": 0,
+        "beneficial_missed": 7952,
+        "beneficial_possible": 8000,
+        "can_loss": 2992.00000000017,
+        "can_n": 11200
+      },
+      "joint": {
+        "n": 22400,
+        "switch": 75,
+        "loss": 9205.000000000327,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6475,
+        "wrong": 6325,
+        "harmful_pass": 0,
+        "beneficial_missed": 7925,
+        "beneficial_possible": 8000,
+        "can_loss": 2965.0000000001637,
+        "can_n": 11200
+      }
+    },
+    "matched_native": {
+      "fixed": {
+        "n": 22400,
+        "switch": 48,
+        "loss": 9245.000000000295,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6435,
+        "wrong": 6365,
+        "harmful_pass": 0,
+        "beneficial_missed": 7965,
+        "beneficial_possible": 8000,
+        "can_loss": 3005.000000000171,
+        "can_n": 11200
+      },
+      "allocation_only": {
+        "n": 22400,
+        "switch": 48,
+        "loss": 9257.000000000287,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6423,
+        "wrong": 6377,
+        "harmful_pass": 0,
+        "beneficial_missed": 7977,
+        "beneficial_possible": 8000,
+        "can_loss": 3017.000000000175,
+        "can_n": 11200
+      },
+      "gate_only": {
+        "n": 22400,
+        "switch": 48,
+        "loss": 9232.00000000031,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6448,
+        "wrong": 6352,
+        "harmful_pass": 0,
+        "beneficial_missed": 7952,
+        "beneficial_possible": 8000,
+        "can_loss": 2992.00000000017,
+        "can_n": 11200
+      },
+      "joint": {
+        "n": 22400,
+        "switch": 48,
+        "loss": 9232.00000000031,
+        "bowl_loss": 6240.000000000537,
+        "bowl_n": 11200,
+        "strict": 6448,
+        "wrong": 6352,
+        "harmful_pass": 0,
+        "beneficial_missed": 7952,
+        "beneficial_possible": 8000,
+        "can_loss": 2992.00000000017,
+        "can_n": 11200
+      }
+    },
+    "matched_rank": {
+      "fixed": {
+        "n": 22400,
+        "switch": 900,
+        "loss": 9325.300000000247,
+        "bowl_loss": 6148.000000000522,
+        "bowl_n": 11200,
+        "strict": 6487,
+        "wrong": 6502,
+        "harmful_pass": 352,
+        "beneficial_missed": 7686,
+        "beneficial_possible": 8000,
+        "can_loss": 3177.3000000002103,
+        "can_n": 11200
+      },
+      "allocation_only": {
+        "n": 22400,
+        "switch": 900,
+        "loss": 9199.900000000338,
+        "bowl_loss": 6223.400000000544,
+        "bowl_n": 11200,
+        "strict": 6296,
+        "wrong": 6241,
+        "harmful_pass": 214,
+        "beneficial_missed": 7782,
+        "beneficial_possible": 8000,
+        "can_loss": 2976.5000000001696,
+        "can_n": 11200
+      },
+      "gate_only": {
+        "n": 22400,
+        "switch": 900,
+        "loss": 9328.800000000254,
+        "bowl_loss": 6235.800000000535,
+        "bowl_n": 11200,
+        "strict": 6382,
+        "wrong": 6462,
+        "harmful_pass": 370,
+        "beneficial_missed": 7711,
+        "beneficial_possible": 8000,
+        "can_loss": 3093.0000000001937,
+        "can_n": 11200
+      },
+      "joint": {
+        "n": 22400,
+        "switch": 900,
+        "loss": 9226.400000000333,
+        "bowl_loss": 6335.300000000548,
+        "bowl_n": 11200,
+        "strict": 6315,
+        "wrong": 6287,
+        "harmful_pass": 272,
+        "beneficial_missed": 7742,
+        "beneficial_possible": 8000,
+        "can_loss": 2891.1000000001495,
+        "can_n": 11200
+      }
+    }
+  },
+  "counts": [
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 12,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 6,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 8,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 7,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 8,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 6,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 24,
+        "allocation_only": 18,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 9,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 16,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 10,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 7,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 7,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 22,
+        "allocation_only": 16,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 12,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 16,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 9,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 6,
+        "allocation_only": 9,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 22,
+        "allocation_only": 18,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 8,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 6,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 8,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 22,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 10,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 1
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 8,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 20,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 1
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 10,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 9,
+        "gate_only": 0,
+        "joint": 1
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 8,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 9,
+        "gate_only": 0,
+        "joint": 1
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 4,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 4,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 16,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 1
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 6,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 11,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 10,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 7,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 15,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 6,
+        "allocation_only": 4,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 11,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 3,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 6,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 6,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 14,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 18,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 7,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 2
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 20,
+        "allocation_only": 14,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 12,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 20,
+        "allocation_only": 16,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 8,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 10,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 8,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 18,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 10,
+        "allocation_only": 6,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 16,
+        "allocation_only": 18,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 6,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 12,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 14,
+        "allocation_only": 6,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 12,
+        "allocation_only": 13,
+        "gate_only": 0,
+        "joint": 0
+      },
+      "common": 0,
+      "rank_cap": 9
+    },
+    {
+      "native": {
+        "fixed": 18,
+        "allocation_only": 8,
+        "gate_only": 2,
+        "joint": 2
+      },
+      "common": 2,
+      "rank_cap": 9
+    }
+  ],
+  "cell_count": 224,
+  "unit_count": 12
+}

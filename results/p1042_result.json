@@ -1,0 +1,41 @@
+{
+  "fixed": {
+    "n": 9600,
+    "loss": 45.6396,
+    "bowl": 72.2625,
+    "can": 19.0167,
+    "sw": 7.62,
+    "harm": 4.82,
+    "miss": 45.2,
+    "strict": 32.938,
+    "wrong": 36.458
+  },
+  "allocation_only": {
+    "n": 9600,
+    "loss": 45.1229,
+    "bowl": 72.0583,
+    "can": 18.1875,
+    "sw": 7.26,
+    "harm": 4.32,
+    "miss": 45.06,
+    "strict": 33.25,
+    "wrong": 35.854
+  },
+  "protected": {
+    "n": 9600,
+    "loss": 45.3438,
+    "bowl": 71.8708,
+    "can": 18.8167,
+    "sw": 7.8,
+    "harm": 4.7,
+    "miss": 44.9,
+    "strict": 33.292,
+    "wrong": 36.188
+  },
+  "gate": {
+    "G1_total": true,
+    "G2_per_target": true,
+    "go": true,
+    "rule": "G1: M overall < F; G2: M bowl<=F bowl+0.25 and M can<=F can+0.25"
+  }
+}

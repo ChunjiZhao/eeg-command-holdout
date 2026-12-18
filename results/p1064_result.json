@@ -1,0 +1,2183 @@
+{
+  "pairs": {
+    "p1062_lemon_lime_calibration": {
+      "subjects": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "matrix": {
+        "early/early": {
+          "correct": 4,
+          "n": 16,
+          "by_target": {
+            "lemon": {
+              "n": 8,
+              "correct": 4,
+              "predicted_second": 4
+            },
+            "lime": {
+              "n": 8,
+              "correct": 0,
+              "predicted_second": 0
+            }
+          },
+          "predicted_second": 4,
+          "by_subject": {
+            "7": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            },
+            "8": {
+              "correct": 1,
+              "n": 4,
+              "auc": 0.5
+            },
+            "9": {
+              "correct": 1,
+              "n": 4,
+              "auc": 0.5
+            },
+            "10": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.75
+            }
+          },
+          "within_auc": 0.4375
+        },
+        "early/late": {
+          "correct": 11,
+          "n": 16,
+          "by_target": {
+            "lemon": {
+              "n": 8,
+              "correct": 8,
+              "predicted_second": 0
+            },
+            "lime": {
+              "n": 8,
+              "correct": 3,
+              "predicted_second": 3
+            }
+          },
+          "predicted_second": 3,
+          "by_subject": {
+            "7": {
+              "correct": 3,
+              "n": 4,
+              "auc": 1.0
+            },
+            "8": {
+              "correct": 3,
+              "n": 4,
+              "auc": 1.0
+            },
+            "9": {
+              "correct": 3,
+              "n": 4,
+              "auc": 0.5
+            },
+            "10": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.0
+            }
+          },
+          "within_auc": 0.625
+        },
+        "late/early": {
+          "correct": 12,
+          "n": 16,
+          "by_target": {
+            "lemon": {
+              "n": 8,
+              "correct": 6,
+              "predicted_second": 2
+            },
+            "lime": {
+              "n": 8,
+              "correct": 6,
+              "predicted_second": 6
+            }
+          },
+          "predicted_second": 8,
+          "by_subject": {
+            "7": {
+              "correct": 3,
+              "n": 4,
+              "auc": 0.75
+            },
+            "8": {
+              "correct": 4,
+              "n": 4,
+              "auc": 1.0
+            },
+            "9": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.75
+            },
+            "10": {
+              "correct": 3,
+              "n": 4,
+              "auc": 0.75
+            }
+          },
+          "within_auc": 0.8125
+        },
+        "late/late": {
+          "correct": 7,
+          "n": 16,
+          "by_target": {
+            "lemon": {
+              "n": 8,
+              "correct": 4,
+              "predicted_second": 4
+            },
+            "lime": {
+              "n": 8,
+              "correct": 3,
+              "predicted_second": 3
+            }
+          },
+          "predicted_second": 7,
+          "by_subject": {
+            "7": {
+              "correct": 4,
+              "n": 4,
+              "auc": 1.0
+            },
+            "8": {
+              "correct": 3,
+              "n": 4,
+              "auc": 0.75
+            },
+            "9": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            },
+            "10": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            }
+          },
+          "within_auc": 0.4375
+        }
+      },
+      "paired": {
+        "early": {
+          "by_image": {
+            "08062.jpg": {
+              "late_only": 1,
+              "early_correct": 3,
+              "late_correct": 4,
+              "both_correct": 3
+            },
+            "08068.jpg": {
+              "late_only": 3,
+              "early_correct": 1,
+              "late_correct": 4,
+              "both_correct": 1
+            },
+            "08201.jpg": {
+              "both_wrong": 3,
+              "early_correct": 0,
+              "late_correct": 1,
+              "late_only": 1
+            },
+            "08202.jpg": {
+              "late_only": 2,
+              "early_correct": 0,
+              "late_correct": 2,
+              "both_wrong": 2
+            }
+          },
+          "mean_margin_shift": {
+            "7": -0.1762288377314037,
+            "8": 0.11934165893921533,
+            "9": 0.00017366767288613805,
+            "10": 0.23964986612349384
+          }
+        },
+        "late": {
+          "by_image": {
+            "08062.jpg": {
+              "late_only": 1,
+              "early_correct": 3,
+              "late_correct": 2,
+              "both_correct": 1,
+              "early_only": 2
+            },
+            "08068.jpg": {
+              "both_correct": 2,
+              "early_correct": 3,
+              "late_correct": 2,
+              "both_wrong": 1,
+              "early_only": 1
+            },
+            "08201.jpg": {
+              "both_correct": 2,
+              "early_correct": 3,
+              "late_correct": 2,
+              "both_wrong": 1,
+              "early_only": 1
+            },
+            "08202.jpg": {
+              "both_correct": 1,
+              "early_correct": 3,
+              "late_correct": 1,
+              "early_only": 2,
+              "both_wrong": 1
+            }
+          },
+          "mean_margin_shift": {
+            "7": -0.8436246776960018,
+            "8": -0.12679690986385495,
+            "9": 0.348820847912223,
+            "10": 2.641566402531491
+          }
+        }
+      },
+      "rows": {
+        "early/early": [
+          {
+            "subject": 7,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.5385901607496658,
+              0.4267687152239051
+            ],
+            "margin": 0.4826794379867855,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.6396275347637597,
+              0.6442308918895548
+            ],
+            "margin": 0.002301678562897591,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.38977823940327166,
+              -0.6540242117004442
+            ],
+            "margin": -0.5219012255518579,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.23358440965357852,
+              -0.37447483688614014
+            ],
+            "margin": -0.07044521361628081,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.7392557694214861,
+              -1.9441763228702216
+            ],
+            "margin": -1.3417160461458537,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.041400593180891836,
+              0.5233358678973109
+            ],
+            "margin": 0.2823682305391014,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.5899332997932016,
+              -1.3422817047049487
+            ],
+            "margin": -0.3761742024558735,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.02673396164719051,
+              -1.4992197766578412
+            ],
+            "margin": -0.7629768691525158,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -1.5257246723495679,
+              -0.18198494570135404
+            ],
+            "margin": -0.853854809025461,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.3547471330213525,
+              0.37703153836567826
+            ],
+            "margin": 0.01114220267216287,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.3608793159083222,
+              -0.19866494145893887
+            ],
+            "margin": -0.27977212868363055,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.19893152057911417,
+              -0.15984246346539055
+            ],
+            "margin": -0.17938699202225236,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.07596637024656785,
+              -0.0395196213910355
+            ],
+            "margin": -0.05774299581880168,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.014420159379528528,
+              -2.0472182567441086
+            ],
+            "margin": -1.01639904868229,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.09042069134299119,
+              -0.04614685643685984
+            ],
+            "margin": -0.06828377388992551,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.0031623308374712916,
+              -0.056767346761252085
+            ],
+            "margin": -0.026802507961890397,
+            "second": false,
+            "correct": false
+          }
+        ],
+        "early/late": [
+          {
+            "subject": 7,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.9051462447072832,
+              -0.28948242717510264
+            ],
+            "margin": -0.597314335941193,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.6965813893031134,
+              -1.7562731068920314
+            ],
+            "margin": -0.529845858794459,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.17610439227530153,
+              0.037593210291664486
+            ],
+            "margin": -0.06925559099181852,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.32298556143339924,
+              0.4452846629334012
+            ],
+            "margin": 0.38413511218340024,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -1.8508996009819336,
+              0.33670747884795965
+            ],
+            "margin": -0.757096061066987,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.07567147504273708,
+              -1.0307077721328364
+            ],
+            "margin": -0.5531896235877867,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.45779831581858976,
+              -0.6319111301697253
+            ],
+            "margin": -0.5448547229941576,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.19104117410548638,
+              0.07697513827581542
+            ],
+            "margin": 0.1340081561906509,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.49559706618013105,
+              -1.4148059959301027
+            ],
+            "margin": -0.45960446487498585,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.4012905376743021,
+              -0.12769792801958135
+            ],
+            "margin": -0.26449423284694173,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.047405492511994884,
+              0.24542005300606795
+            ],
+            "margin": 0.09900728024703653,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -1.6314852064915417,
+              0.279313928706051
+            ],
+            "margin": -0.6760856388927454,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.04123034637477638,
+              -0.044685500329728484
+            ],
+            "margin": -0.04295792335225243,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.0315832968965593,
+              -0.05881410866100348
+            ],
+            "margin": -0.045198702778781394,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.07771745265329467,
+              -0.04845721402842969
+            ],
+            "margin": -0.06308733334086218,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.051587603239682187,
+              -0.0671822015343903
+            ],
+            "margin": -0.05938490238703625,
+            "second": false,
+            "correct": false
+          }
+        ],
+        "late/early": [
+          {
+            "subject": 7,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.4253917735979956,
+              2.5985402081641427
+            ],
+            "margin": 1.5119659908810692,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.5157651103769355,
+              0.2086911067410529
+            ],
+            "margin": -0.1535370018179413,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.4449207464788253,
+              4.146135986500804
+            ],
+            "margin": 1.8506076200109893,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.6134523074600446,
+              0.2816054385815283
+            ],
+            "margin": 0.4475288730207865,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.5484650224182503,
+              -1.0633225026646
+            ],
+            "margin": -0.8058937625414252,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.2662288340610667,
+              -0.4087290689463201
+            ],
+            "margin": -0.3374789515036934,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.423936573435336,
+              0.9904743233411377
+            ],
+            "margin": 0.2832688749529009,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.43446941807855133,
+              0.14719665164994022
+            ],
+            "margin": 0.2908330348642458,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -1.8907598283636018,
+              0.5664266850109279
+            ],
+            "margin": -0.662166571676337,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.708632758522261,
+              -0.6275600636877878
+            ],
+            "margin": 0.04053634741723661,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.24576745023146473,
+              -0.643923444032976
+            ],
+            "margin": -0.19907799690075562,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.2874329193525502,
+              -0.1543896360069517
+            ],
+            "margin": 0.06652164167279925,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.7087410621843413,
+              -1.0950476125380693
+            ],
+            "margin": -0.19315327517686398,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.13613652351353006,
+              -21.181166429399326
+            ],
+            "margin": -10.658651476456429,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              3.6142744504612496,
+              0.6341436236494913
+            ],
+            "margin": 2.1242090370553703,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.938976520714153,
+              0.10586866701285205
+            ],
+            "margin": -0.4165539268506505,
+            "second": false,
+            "correct": false
+          }
+        ],
+        "late/late": [
+          {
+            "subject": 7,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.05352313102377665,
+              -0.3292129714943496
+            ],
+            "margin": -0.13784492023528647,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.7035882600067549,
+              -2.620937503946866
+            ],
+            "margin": -0.9586746219700556,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              1.316550774103816,
+              0.42520499629743713
+            ],
+            "margin": 0.8708778852006266,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.6272359178818288,
+              0.3881809387493951
+            ],
+            "margin": 0.5077084283156119,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              -0.3508785953893073,
+              0.213896047180065
+            ],
+            "margin": -0.06849127410462116,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.20127360600510366,
+              -1.8008285993101958
+            ],
+            "margin": -0.799777496652546,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.12070982506158813,
+              0.22069222965224133
+            ],
+            "margin": 0.0499912022953266,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              0.015774122892583828,
+              -0.5321358733356862
+            ],
+            "margin": -0.2581808752215512,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.49073965940864855,
+              1.7807803322307383
+            ],
+            "margin": 1.1357599958196933,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              1.036445500711801,
+              0.2827613496267406
+            ],
+            "margin": 0.6596034251692708,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.6572665281382912,
+              0.15207907581276375
+            ],
+            "margin": -0.25259372616276377,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -1.9242686236907636,
+              0.12092285836203331
+            ],
+            "margin": -0.9016728826643652,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08062.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              2.882760750108047,
+              -0.3651292401774192
+            ],
+            "margin": 1.2588157549653138,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08068.jpg",
+            "label": 0,
+            "word": "lemon",
+            "read_margins": [
+              0.9957413255686813,
+              0.08764260011049022
+            ],
+            "margin": 0.5416919628395858,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08201.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.7280280244625664,
+              0.26177578862902584
+            ],
+            "margin": -0.2331261179167703,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "08202.jpg",
+            "label": 1,
+            "word": "lime",
+            "read_margins": [
+              -0.11972264675866068,
+              -0.17080861562281976
+            ],
+            "margin": -0.1452656311907402,
+            "second": false,
+            "correct": false
+          }
+        ]
+      },
+      "max_prior_margin_difference": 0.0,
+      "prior_features_sha256": "71a042d74b431c7d14e66ffed7d1d8837b1e42f4d68afd1728cc0f8fac531bfb",
+      "prior_margins_sha256": "744e89852a72490e0a1daa35e0a16f0e19331dd6eb92af0d89e392d3ae332066"
+    },
+    "p1063_carrot_cucumber_calibration": {
+      "subjects": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "matrix": {
+        "early/early": {
+          "correct": 5,
+          "n": 16,
+          "by_target": {
+            "carrot": {
+              "n": 8,
+              "correct": 2,
+              "predicted_second": 6
+            },
+            "cucumber": {
+              "n": 8,
+              "correct": 3,
+              "predicted_second": 3
+            }
+          },
+          "predicted_second": 9,
+          "by_subject": {
+            "7": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.5
+            },
+            "8": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            },
+            "9": {
+              "correct": 1,
+              "n": 4,
+              "auc": 0.5
+            },
+            "10": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.75
+            }
+          },
+          "within_auc": 0.4375
+        },
+        "early/late": {
+          "correct": 6,
+          "n": 16,
+          "by_target": {
+            "carrot": {
+              "n": 8,
+              "correct": 0,
+              "predicted_second": 8
+            },
+            "cucumber": {
+              "n": 8,
+              "correct": 6,
+              "predicted_second": 6
+            }
+          },
+          "predicted_second": 14,
+          "by_subject": {
+            "7": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.5
+            },
+            "8": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.5
+            },
+            "9": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            },
+            "10": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.75
+            }
+          },
+          "within_auc": 0.4375
+        },
+        "late/early": {
+          "correct": 9,
+          "n": 16,
+          "by_target": {
+            "carrot": {
+              "n": 8,
+              "correct": 4,
+              "predicted_second": 4
+            },
+            "cucumber": {
+              "n": 8,
+              "correct": 5,
+              "predicted_second": 5
+            }
+          },
+          "predicted_second": 9,
+          "by_subject": {
+            "7": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.5
+            },
+            "8": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.75
+            },
+            "9": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.25
+            },
+            "10": {
+              "correct": 3,
+              "n": 4,
+              "auc": 1.0
+            }
+          },
+          "within_auc": 0.625
+        },
+        "late/late": {
+          "correct": 4,
+          "n": 16,
+          "by_target": {
+            "carrot": {
+              "n": 8,
+              "correct": 1,
+              "predicted_second": 7
+            },
+            "cucumber": {
+              "n": 8,
+              "correct": 3,
+              "predicted_second": 3
+            }
+          },
+          "predicted_second": 10,
+          "by_subject": {
+            "7": {
+              "correct": 0,
+              "n": 4,
+              "auc": 0.0
+            },
+            "8": {
+              "correct": 1,
+              "n": 4,
+              "auc": 0.25
+            },
+            "9": {
+              "correct": 2,
+              "n": 4,
+              "auc": 0.5
+            },
+            "10": {
+              "correct": 1,
+              "n": 4,
+              "auc": 0.0
+            }
+          },
+          "within_auc": 0.1875
+        }
+      },
+      "paired": {
+        "early": {
+          "by_image": {
+            "02475.jpg": {
+              "early_only": 1,
+              "early_correct": 1,
+              "late_correct": 0,
+              "both_wrong": 3
+            },
+            "02473.jpg": {
+              "both_wrong": 3,
+              "early_correct": 1,
+              "late_correct": 0,
+              "early_only": 1
+            },
+            "03975.jpg": {
+              "both_correct": 2,
+              "early_correct": 2,
+              "late_correct": 3,
+              "late_only": 1,
+              "both_wrong": 1
+            },
+            "03979.jpg": {
+              "late_only": 2,
+              "early_correct": 1,
+              "late_correct": 3,
+              "both_wrong": 1,
+              "both_correct": 1
+            }
+          },
+          "mean_margin_shift": {
+            "7": 0.10972917391601439,
+            "8": 0.09698972341970552,
+            "9": 0.44524315617994703,
+            "10": -0.006118868352827555
+          }
+        },
+        "late": {
+          "by_image": {
+            "02475.jpg": {
+              "both_wrong": 3,
+              "early_correct": 1,
+              "late_correct": 0,
+              "early_only": 1
+            },
+            "02473.jpg": {
+              "early_only": 2,
+              "early_correct": 3,
+              "late_correct": 1,
+              "both_correct": 1,
+              "both_wrong": 1
+            },
+            "03975.jpg": {
+              "both_wrong": 1,
+              "early_correct": 2,
+              "late_correct": 3,
+              "late_only": 1,
+              "both_correct": 2
+            },
+            "03979.jpg": {
+              "early_only": 3,
+              "early_correct": 3,
+              "late_correct": 0,
+              "both_wrong": 1
+            }
+          },
+          "mean_margin_shift": {
+            "7": -0.19775086709916737,
+            "8": 0.5091069702975691,
+            "9": 0.11663008018006293,
+            "10": -0.30417272529476524
+          }
+        }
+      },
+      "rows": {
+        "early/early": [
+          {
+            "subject": 7,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.1879594972760337,
+              -0.0937812713168524
+            ],
+            "margin": -0.14087038429644305,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.38843689736168463,
+              0.412610589356933
+            ],
+            "margin": 0.40052374335930885,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.452232835762878,
+              1.1677185149053764
+            ],
+            "margin": 0.8099756753341272,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.10679272971723813,
+              -0.5195800891975013
+            ],
+            "margin": -0.2063936797401316,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.3077231188354039,
+              2.121346804419261
+            ],
+            "margin": 1.2145349616273324,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.17787220128860123,
+              2.9688500899546795
+            ],
+            "margin": 1.3954889443330392,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.4733919758285925,
+              0.26939617185773185
+            ],
+            "margin": -0.10199790198543032,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.08509802115818099,
+              -0.547796630517122
+            ],
+            "margin": -0.2313493046794705,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              1.2759331802282354,
+              1.0075200702434794
+            ],
+            "margin": 1.1417266252358576,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.4987216061589863,
+              -0.16290994592365618
+            ],
+            "margin": -0.33081577604132123,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.6188825664364261,
+              0.12912104719960527
+            ],
+            "margin": -0.24488075961841044,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.5537787714880588,
+              -0.0852615260872367
+            ],
+            "margin": -0.31952014878764773,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.0010852444897057126,
+              0.011799951327339672
+            ],
+            "margin": 0.006442597908522692,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.03022956006257245,
+              0.016142397028077106
+            ],
+            "margin": 0.023185978545324778,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.12743250189276134,
+              0.003283841358834083
+            ],
+            "margin": 0.06535817162579771,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.021032144894240518,
+              0.020876392856946854
+            ],
+            "margin": 0.020954268875593686,
+            "second": true,
+            "correct": true
+          }
+        ],
+        "early/late": [
+          {
+            "subject": 7,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.22819486475057926,
+              1.2340382101266523
+            ],
+            "margin": 0.5029216726880366,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.09893600825989235,
+              0.022061667101942517
+            ],
+            "margin": 0.06049883768091743,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.6585339085841806,
+              0.32884559278100833
+            ],
+            "margin": 0.49368975068259446,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.6834621063886773,
+              -0.19337852784993637
+            ],
+            "margin": 0.24504178926937048,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              1.2503696984295256,
+              0.4997436908547239
+            ],
+            "margin": 0.8750566946421248,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.0134893007103562,
+              0.9984647731095675
+            ],
+            "margin": 0.4924877361996056,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.4444892206934051,
+              0.292880920711989
+            ],
+            "margin": 0.36868507070269707,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              1.3131125815780853,
+              0.5436996012816453
+            ],
+            "margin": 0.9284060914298653,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              3.9750843886746994,
+              0.42117334711536053
+            ],
+            "margin": 2.19812886789503,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.2054151782532816,
+              0.25888358966569897
+            ],
+            "margin": 0.23214938395949028,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.743699144336291,
+              0.25086080607693884
+            ],
+            "margin": -0.2464191691296761,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.32082020965950053,
+              0.00806717522634437
+            ],
+            "margin": -0.15637651721657808,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.03082903819870663,
+              0.013550509103751891
+            ],
+            "margin": 0.02218977365122926,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.0019594758162472387,
+              0.03210892528219077
+            ],
+            "margin": 0.017034200549219003,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.012543409582472603,
+              0.0283970403363792
+            ],
+            "margin": 0.020470224959425902,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.03212539261889087,
+              0.031417296149218094
+            ],
+            "margin": 0.03177134438405448,
+            "second": true,
+            "correct": true
+          }
+        ],
+        "late/early": [
+          {
+            "subject": 7,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.5056911178617894,
+              0.2762838594159712
+            ],
+            "margin": 0.39098748863888033,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.17393631787905695,
+              -0.2878973610367715
+            ],
+            "margin": -0.23091683945791422,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 7,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -1.026605124927121,
+              -0.6984433701860633
+            ],
+            "margin": -0.8625242475565922,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.7267570433041306,
+              0.8505287783912585
+            ],
+            "margin": 0.7886429108476946,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              1.2796186535494778,
+              -0.27005300472096505
+            ],
+            "margin": 0.5047828244142564,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.7696453320616711,
+              0.02712923376936416
+            ],
+            "margin": -0.37125804914615346,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.8223682225230263,
+              -0.9365375471230377
+            ],
+            "margin": -0.057084662300005695,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              1.0047604674589778,
+              0.5069766178900748
+            ],
+            "margin": 0.7558685426745263,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.12485249412754768,
+              0.5842946968578281
+            ],
+            "margin": 0.35457359549268785,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.180468810692552,
+              -0.4633497049031773
+            ],
+            "margin": -0.3219092577978646,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.168119439421486,
+              -0.010644085042427559
+            ],
+            "margin": 0.07873767718952922,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.7480345722145545,
+              0.07360608659309303
+            ],
+            "margin": -0.33721424281073076,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.4282071628153515,
+              0.27754663438943034
+            ],
+            "margin": -0.07533026421296057,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.46304963375213104,
+              -0.43864668535419293
+            ],
+            "margin": 0.012201474198969053,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              3.1258244385194107,
+              0.35073782831771644
+            ],
+            "margin": 1.7382811334185635,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.21718212187138125,
+              -0.03475507313926049
+            ],
+            "margin": 0.09121352436606038,
+            "second": true,
+            "correct": true
+          }
+        ],
+        "late/late": [
+          {
+            "subject": 7,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.38417410482556036,
+              -0.36765597061642386
+            ],
+            "margin": 0.008259067104568252,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              -0.18983067929863023,
+              0.4503721999479258
+            ],
+            "margin": 0.1302707603246478,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.12854062124686752,
+              -0.9034858547252704
+            ],
+            "margin": -0.516013237986069,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 7,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.4164448214759319,
+              -0.238216669259564
+            ],
+            "margin": -0.327330745367748,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              1.9458494616963355,
+              -1.016129937855299
+            ],
+            "margin": 0.46485976192051826,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              1.1375451347373429,
+              2.7505598824016526
+            ],
+            "margin": 1.9440525085694977,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 8,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              1.7265781496345158,
+              0.5638777700861677
+            ],
+            "margin": 1.1452279598603416,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 8,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.12024977964892472,
+              -1.2505576073859903
+            ],
+            "margin": -0.6854036935174576,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.4063232394946362,
+              -0.08975545998575488
+            ],
+            "margin": 0.1582838897544407,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 9,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.1781079566445441,
+              -0.24457651732900065
+            ],
+            "margin": -0.03323428034222828,
+            "second": false,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.23643125913413904,
+              0.31198320152242554
+            ],
+            "margin": 0.2742072303282823,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 9,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.20662414313111227,
+              -0.11047335076213025
+            ],
+            "margin": -0.15854874694662124,
+            "second": false,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02475.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.8190824910036573,
+              0.24524459328222087
+            ],
+            "margin": 0.532163542142939,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "02473.jpg",
+            "label": 0,
+            "word": "carrot",
+            "read_margins": [
+              0.2416298630255698,
+              -0.13386467307381456
+            ],
+            "margin": 0.05388259497587762,
+            "second": true,
+            "correct": false
+          },
+          {
+            "subject": 10,
+            "image": "03975.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              -0.703106723764527,
+              0.7602829560159747
+            ],
+            "margin": 0.028588116125723873,
+            "second": true,
+            "correct": true
+          },
+          {
+            "subject": 10,
+            "image": "03979.jpg",
+            "label": 1,
+            "word": "cucumber",
+            "read_margins": [
+              0.03297315870234112,
+              -0.16289173200827944
+            ],
+            "margin": -0.06495928665296916,
+            "second": false,
+            "correct": false
+          }
+        ]
+      },
+      "max_prior_margin_difference": 0.0,
+      "prior_features_sha256": "5d3db6174370fab76c13c1d9a957bace242710eba72a1e902a20a51cfe4230f7",
+      "prior_margins_sha256": "2ab4e472313bfd97f751a108af74b6147f2ee5956b8fda4066b5a4b75c344d37"
+    }
+  },
+  "features_sha256": "c71b2d8b0d32c8c6556d61141b336654af53fed8604ecfd1895558574de78f45"
+}

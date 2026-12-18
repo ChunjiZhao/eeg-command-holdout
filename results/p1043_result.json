@@ -1,0 +1,315 @@
+{
+  "fixed": {
+    "n": 38400,
+    "loss": 44.8505,
+    "bowl": 72.8104,
+    "can": 16.8906,
+    "sw": 29.18,
+    "harm": 15.98,
+    "miss": 165.6,
+    "strict": 33.089,
+    "wrong": 35.396
+  },
+  "allocation_only": {
+    "n": 38400,
+    "loss": 44.787,
+    "bowl": 72.4979,
+    "can": 17.076,
+    "sw": 29.66,
+    "harm": 16.44,
+    "miss": 165.16,
+    "strict": 33.167,
+    "wrong": 35.339
+  },
+  "protected": {
+    "n": 38400,
+    "loss": 44.9964,
+    "bowl": 72.8812,
+    "can": 17.1115,
+    "sw": 29.18,
+    "harm": 16.58,
+    "miss": 165.94,
+    "strict": 32.943,
+    "wrong": 35.542
+  },
+  "n_scenes": 12,
+  "scenes": [
+    29002,
+    29019,
+    29032,
+    29050,
+    29083,
+    29097,
+    29114,
+    29144,
+    29163,
+    29183,
+    29192,
+    29225
+  ],
+  "gate_A_vs_F_primary": {
+    "G1_total": true,
+    "G2_per_target": true,
+    "go": true
+  },
+  "gate_M_vs_F_secondary": {
+    "G1_total": false,
+    "G2_per_target": true,
+    "go": false
+  },
+  "gate": {
+    "primary": "A vs F",
+    "G1_total": true,
+    "G2_per_target": true,
+    "go": true,
+    "secondary_M_vs_F": {
+      "G1_total": false,
+      "G2_per_target": true,
+      "go": false
+    },
+    "rule": "G1: arm overall < F; G2: arm bowl<=F bowl+0.25 and arm can<=F can+0.25"
+  },
+  "per_scene": {
+    "29002": {
+      "fixed": {
+        "n": 3200,
+        "loss": 49.6437,
+        "bowl": 96.325,
+        "can": 2.9625
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 49.3437,
+        "bowl": 95.8,
+        "can": 2.8875
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 49.675,
+        "bowl": 96.2375,
+        "can": 3.1125
+      }
+    },
+    "29019": {
+      "fixed": {
+        "n": 3200,
+        "loss": 32.5,
+        "bowl": 28.35,
+        "can": 36.65
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 32.475,
+        "bowl": 28.65,
+        "can": 36.3
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 32.6937,
+        "bowl": 28.3875,
+        "can": 37.0
+      }
+    },
+    "29032": {
+      "fixed": {
+        "n": 3200,
+        "loss": 51.6875,
+        "bowl": 93.625,
+        "can": 9.75
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 51.0,
+        "bowl": 92.875,
+        "can": 9.125
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 51.5,
+        "bowl": 93.0,
+        "can": 10.0
+      }
+    },
+    "29050": {
+      "fixed": {
+        "n": 3200,
+        "loss": 51.5,
+        "bowl": 94.75,
+        "can": 8.25
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 51.9375,
+        "bowl": 94.0,
+        "can": 9.875
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 51.625,
+        "bowl": 94.5,
+        "can": 8.75
+      }
+    },
+    "29083": {
+      "fixed": {
+        "n": 3200,
+        "loss": 52.1875,
+        "bowl": 94.0,
+        "can": 10.375
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 51.125,
+        "bowl": 93.75,
+        "can": 8.5
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 52.6875,
+        "bowl": 95.375,
+        "can": 10.0
+      }
+    },
+    "29097": {
+      "fixed": {
+        "n": 3200,
+        "loss": 50.0,
+        "bowl": 100.0,
+        "can": 0.0
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 50.0,
+        "bowl": 100.0,
+        "can": 0.0
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 50.0,
+        "bowl": 100.0,
+        "can": 0.0
+      }
+    },
+    "29114": {
+      "fixed": {
+        "n": 3200,
+        "loss": 32.1437,
+        "bowl": 28.1625,
+        "can": 36.125
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 32.25,
+        "bowl": 28.2,
+        "can": 36.3
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 32.375,
+        "bowl": 28.275,
+        "can": 36.475
+      }
+    },
+    "29144": {
+      "fixed": {
+        "n": 3200,
+        "loss": 51.1875,
+        "bowl": 93.75,
+        "can": 8.625
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 52.0625,
+        "bowl": 94.25,
+        "can": 9.875
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 51.25,
+        "bowl": 93.625,
+        "can": 8.875
+      }
+    },
+    "29163": {
+      "fixed": {
+        "n": 3200,
+        "loss": 51.4375,
+        "bowl": 93.75,
+        "can": 9.125
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 50.75,
+        "bowl": 92.125,
+        "can": 9.375
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 51.4375,
+        "bowl": 94.375,
+        "can": 8.5
+      }
+    },
+    "29183": {
+      "fixed": {
+        "n": 3200,
+        "loss": 31.6125,
+        "bowl": 27.975,
+        "can": 35.25
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 32.275,
+        "bowl": 28.1625,
+        "can": 36.3875
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 31.9375,
+        "bowl": 28.275,
+        "can": 35.6
+      }
+    },
+    "29192": {
+      "fixed": {
+        "n": 3200,
+        "loss": 32.0562,
+        "bowl": 28.1625,
+        "can": 35.95
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 32.5375,
+        "bowl": 28.1625,
+        "can": 36.9125
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 32.4625,
+        "bowl": 28.275,
+        "can": 36.65
+      }
+    },
+    "29225": {
+      "fixed": {
+        "n": 3200,
+        "loss": 52.25,
+        "bowl": 94.875,
+        "can": 9.625
+      },
+      "allocation_only": {
+        "n": 3200,
+        "loss": 51.6875,
+        "bowl": 94.0,
+        "can": 9.375
+      },
+      "protected": {
+        "n": 3200,
+        "loss": 52.3125,
+        "bowl": 94.25,
+        "can": 10.375
+      }
+    }
+  },
+  "scene_wins_A_lt_F": 6
+}
