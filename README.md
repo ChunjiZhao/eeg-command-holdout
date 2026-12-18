@@ -4,7 +4,7 @@ This repository contains the code, summarized results, and CVPR-style paper for 
 
 ## Assignment mapping
 
-- **Paper (English, CVPR 2026 template):** `paper/main.pdf`; source in `paper/`.
+- **Paper (English, CVPR 2026 template):** `Do_EEG_Decoders_Generalize_Strict_Image_and_Session_Holdout_Evaluation_for_Robot_Command_Disambiguation.pdf`; source in `paper/`.
 - **Complete experimental results:** tables and figures in the paper; machine-readable summaries in `results/*.json`.
 - **Code:** scoring and analysis scripts in `src/`, figure generation in `figures/make_figures.py`.
 - **ARIS:** the local ARIS CLI is installed (`aris` v0.4.28), but no executor API key is configured locally (`aris doctor` reports `API auth: NOT FOUND`). The paper was therefore prepared directly from the frozen project protocols and results rather than through a live ARIS model call.
